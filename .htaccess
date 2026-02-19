@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# se NON è un file reale
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# manda tutto a index.php
+RewriteRule ^(.*)$ index.php [QSA,L]
